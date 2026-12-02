@@ -1,0 +1,14 @@
+{
+ "ANGLE": {
+  "samples": 1533,
+  "turn_MAE_pct": 1.8267978929341164,
+  "turn_direction_acc": 0.8871493803000652,
+  "baseline_always_straight_acc": 0.4735812133072407
+ },
+ "SEEK": {
+  "samples": 2058,
+  "turn_MAE_pct": 14.208790348599313,
+  "turn_direction_acc": 0.2944606413994169,
+  "baseline_always_straight_acc": 0.22254616132167152
+ }
+}

@@ -1,0 +1,44 @@
+
+idf_component_register(
+    SRCS
+        "SmartCart_Firmware.c"
+        "mcp23017/mcp23017.c"
+        "spi_bus/spi_bus_manager.c"
+        "storage/sd_card.c"
+        "catalogue/product_catalog.c"
+        "cart/cart_manager.c"
+        "gm65/gm65_uart.c"
+        "gm65/barcode_processor.c"
+        "gm65/barcode_handler.c"
+        "wifi/wifi_manager.c"
+        "webserver/web_api.c"
+        "sensors/hcsr04.c"
+        "uwb/uwb_manager.c"
+
+    INCLUDE_DIRS
+        "."
+        "mcp23017"
+        "spi_bus"
+        "storage"
+        "catalogue"
+        "cart"
+        "webserver"
+        "gm65"
+        "wifi"
+        "sensors"
+        "uwb"
+
+    REQUIRES
+        driver
+        fatfs
+        sdmmc
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_http_server
+        nvs_flash
+        esp_timer
+        esp_rom
+        decadriver
+        libdeca
+)

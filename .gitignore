@@ -1,0 +1,22 @@
+# ESP-IDF build output and generated config
+build/
+managed_components/
+sdkconfig.old
+dependencies.lock
+.vscode/
+
+# Old copies and backups (not part of the repository)
+AAA/
+backup_before_step*/
+
+# Android
+.gradle/
+.idea/
+*.iml
+local.properties
+captures/
+android_app/app/build/
+
+# OS files
+.DS_Store
+Thumbs.db

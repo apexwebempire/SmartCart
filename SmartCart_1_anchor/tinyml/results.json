@@ -1,0 +1,58 @@
+{
+ "results": {
+  "train_samples": 30000,
+  "test_samples": 7500,
+  "train_runs": 240,
+  "test_runs": 60,
+  "MAE_L": 5.352809139457652,
+  "MAE_R": 5.190549045568649,
+  "action_accuracy": 0.6061333333333333,
+  "MAE_ANGLE": 8.237096247744448,
+  "acc_ANGLE": 0.8317025440313112,
+  "MAE_SEEK": 8.345951906454841,
+  "acc_SEEK": 0.2852283770651118,
+  "MAE_HOLD": 2.7400912978431804,
+  "acc_HOLD": 0.6412386706948641,
+  "MAE_STOPPED": 1.9654194019695383,
+  "acc_STOPPED": 0.781919111816019,
+  "stop_missed_pct": 15.45152212842159,
+  "front_obstacle_samples": 113,
+  "front_obstacle_moved_pct": 54.86725663716814,
+  "params": 450,
+  "int8_weights_bytes": 450,
+  "float32_weights_bytes": 1800,
+  "MACs_per_inference": 416
+ },
+ "confusion": [
+  [
+   2684,
+   12,
+   1177,
+   36
+  ],
+  [
+   0,
+   444,
+   647,
+   22
+  ],
+  [
+   4,
+   72,
+   1034,
+   74
+  ],
+  [
+   3,
+   78,
+   829,
+   384
+  ]
+ ],
+ "labels": [
+  "stop",
+  "left",
+  "straight",
+  "right"
+ ]
+}
